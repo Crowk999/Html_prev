@@ -1,0 +1,48 @@
+ #haha{
+    background-color: black;
+    height: 600px;
+    width:450px;
+}
+.ok{
+    height: 180px;
+    width: 50%;
+    border-radius: 50%;
+    background-color: green;
+    margin-left: 90px;
+}
+#out{
+    height: 250px;
+    width: 50px;
+    background-color: blue;
+    margin-left: 180px;
+}
+#red{
+    background-color: red;
+}
+#yellow{
+    background-color: yellow;
+}
+
+*{
+    color: antiquewhite;
+    text-decoration: none;
+}
+#navbar{
+    height: 60px;
+    background-color: black;  
+    border-width: 20px;
+    border-color: blue;
+    border-radius: 9px;
+}
+button{
+    background-color:#f08804 ;
+}
+#logo{
+    color: #f08804;
+}
+a{
+    margin-right: 250px;
+}
+#search{
+    color: blue;
+}

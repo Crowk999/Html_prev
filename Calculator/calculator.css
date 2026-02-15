@@ -1,0 +1,50 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body,html{
+    height: 1vh;
+    width: 100%;
+}
+body{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 150px;
+}
+.screen{
+    background-color: brown;
+    border: 2px solid black;
+    border-bottom: 0;
+    border-radius: 15px 15px 0 0;
+    height: 100px;
+    width: 500px;
+    font-size: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.buttons{
+    width: 500px;
+    border: 2px solid black;
+    border-bottom: 0;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+button{
+    width: 125px;
+    height: 80px;
+    font-size: 35px;
+    position: relative;
+    gap: 5px;
+}
+.equal{
+    width: 503.2px;
+    height: 80px;
+    border: 2px solid black;
+    border-top: 0;
+    border-radius: 0 0 15px 15px;
+    
+}
